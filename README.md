@@ -1,9 +1,6 @@
 # 🔐 Random Password Generator
 
-A Python program that generates random passwords based on user input.
-
-## ▶️ Demo
-[Watch the demo video](demo.mp4)
+A Python program that generates random passwords based on user input
 
 ## Features
 - Generates random passwords
